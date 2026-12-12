@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:00:12.044217+08:00",
+  "generated_at": "2026-12-12T16:52:30.931937+08:00",
   "stocks": {
     "0050": {
       "stock_id": "0050",
@@ -22364,6 +22364,356 @@
         "upper": 50.9246,
         "middle": 45.5125,
         "lower": 40.1004
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": false,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6698": {
+      "stock_id": "6698",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 27.35,
+      "ma20": 27.1925,
+      "ma60": 29.66,
+      "rsi6": 47.0177,
+      "rsi14": 46.9581,
+      "bollinger": {
+        "upper": 29.6371,
+        "middle": 27.1925,
+        "lower": 24.7479
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": true,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6706": {
+      "stock_id": "6706",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 93.1,
+      "ma20": 97.93,
+      "ma60": 125.7933,
+      "rsi6": 39.6609,
+      "rsi14": 41.7096,
+      "bollinger": {
+        "upper": 113.4825,
+        "middle": 97.93,
+        "lower": 82.3775
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": false,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6715": {
+      "stock_id": "6715",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 235.0,
+      "ma20": 298.475,
+      "ma60": 397.7167,
+      "rsi6": 20.8365,
+      "rsi14": 32.1005,
+      "bollinger": {
+        "upper": 371.2091,
+        "middle": 298.475,
+        "lower": 225.7409
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": false,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6719": {
+      "stock_id": "6719",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 166.0,
+      "ma20": 166.7,
+      "ma60": 175.6583,
+      "rsi6": 45.1685,
+      "rsi14": 46.2105,
+      "bollinger": {
+        "upper": 174.3642,
+        "middle": 166.7,
+        "lower": 159.0358
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": false,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6722": {
+      "stock_id": "6722",
+      "date": "2026-12-11",
+      "trading_days": 218,
+      "close": 27.25,
+      "ma20": 28.84,
+      "ma60": 31.0367,
+      "rsi6": 25.4116,
+      "rsi14": 34.1247,
+      "bollinger": {
+        "upper": 30.5156,
+        "middle": 28.84,
+        "lower": 27.1644
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": false,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6742": {
+      "stock_id": "6742",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 42.55,
+      "ma20": 45.3975,
+      "ma60": 52.4775,
+      "rsi6": 36.3614,
+      "rsi14": 41.5414,
+      "bollinger": {
+        "upper": 51.0967,
+        "middle": 45.3975,
+        "lower": 39.6983
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": false,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6743": {
+      "stock_id": "6743",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 35.3,
+      "ma20": 32.2375,
+      "ma60": 31.525,
+      "rsi6": 73.3182,
+      "rsi14": 61.2132,
+      "bollinger": {
+        "upper": 36.1709,
+        "middle": 32.2375,
+        "lower": 28.3041
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": true,
+        "above_ma60": true,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6753": {
+      "stock_id": "6753",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 108.0,
+      "ma20": 105.465,
+      "ma60": 117.4967,
+      "rsi6": 51.6781,
+      "rsi14": 49.2951,
+      "bollinger": {
+        "upper": 113.8926,
+        "middle": 105.465,
+        "lower": 97.0374
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": true,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6754": {
+      "stock_id": "6754",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 39.6,
+      "ma20": 39.1825,
+      "ma60": 40.2783,
+      "rsi6": 53.1089,
+      "rsi14": 50.3128,
+      "bollinger": {
+        "upper": 40.561,
+        "middle": 39.1825,
+        "lower": 37.804
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": true,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6756": {
+      "stock_id": "6756",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 73.1,
+      "ma20": 89.005,
+      "ma60": 101.8483,
+      "rsi6": 22.3294,
+      "rsi14": 33.6329,
+      "bollinger": {
+        "upper": 109.614,
+        "middle": 89.005,
+        "lower": 68.396
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": false,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6757": {
+      "stock_id": "6757",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 50.6,
+      "ma20": 52.67,
+      "ma60": 53.5433,
+      "rsi6": 40.4233,
+      "rsi14": 42.4322,
+      "bollinger": {
+        "upper": 57.6912,
+        "middle": 52.67,
+        "lower": 47.6488
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": false,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6768": {
+      "stock_id": "6768",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 58.0,
+      "ma20": 57.085,
+      "ma60": 60.675,
+      "rsi6": 56.3613,
+      "rsi14": 49.4981,
+      "bollinger": {
+        "upper": 60.664,
+        "middle": 57.085,
+        "lower": 53.506
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": true,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6770": {
+      "stock_id": "6770",
+      "date": "2026-12-11",
+      "trading_days": 228,
+      "close": 47.25,
+      "ma20": 51.005,
+      "ma60": 61.9933,
+      "rsi6": 33.8727,
+      "rsi14": 39.5515,
+      "bollinger": {
+        "upper": 56.3532,
+        "middle": 51.005,
+        "lower": 45.6568
+      },
+      "signals": {
+        "above_upper": false,
+        "below_lower": false,
+        "above_ma20": false,
+        "above_ma60": false,
+        "rsi6_below_20": false,
+        "rsi6_above_80": false,
+        "rsi14_below_20": false,
+        "rsi14_above_80": false
+      }
+    },
+    "6771": {
+      "stock_id": "6771",
+      "date": "2026-12-11",
+      "trading_days": 227,
+      "close": 33.0,
+      "ma20": 34.2325,
+      "ma60": 38.4458,
+      "rsi6": 28.3407,
+      "rsi14": 29.0696,
+      "bollinger": {
+        "upper": 35.9816,
+        "middle": 34.2325,
+        "lower": 32.4834
       },
       "signals": {
         "above_upper": false,
