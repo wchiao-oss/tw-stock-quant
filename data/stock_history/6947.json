@@ -2,226 +2,404 @@
   "stock_id": "6947",
   "prices": [
     {
+      "date": "2026-07-23",
+      "close": 78.5
+    },
+    {
+      "date": "2026-07-24",
+      "close": 80.0
+    },
+    {
+      "date": "2026-07-27",
+      "close": 76.0
+    },
+    {
+      "date": "2026-07-28",
+      "close": 72.1
+    },
+    {
+      "date": "2026-07-29",
+      "close": 69.3
+    },
+    {
+      "date": "2026-07-30",
+      "close": 68.6
+    },
+    {
+      "date": "2026-07-31",
+      "close": 69.2
+    },
+    {
+      "date": "2026-08-03",
+      "close": 69.8
+    },
+    {
+      "date": "2026-08-04",
+      "close": 76.7
+    },
+    {
+      "date": "2026-08-05",
+      "close": 80.9
+    },
+    {
+      "date": "2026-08-06",
+      "close": 81.6
+    },
+    {
+      "date": "2026-08-07",
+      "close": 80.6
+    },
+    {
+      "date": "2026-08-10",
+      "close": 78.4
+    },
+    {
+      "date": "2026-08-11",
+      "close": 76.0
+    },
+    {
+      "date": "2026-08-12",
+      "close": 75.2
+    },
+    {
+      "date": "2026-08-13",
+      "close": 74.6
+    },
+    {
+      "date": "2026-08-14",
+      "close": 72.3
+    },
+    {
+      "date": "2026-08-17",
+      "close": 74.0
+    },
+    {
+      "date": "2026-08-18",
+      "close": 72.1
+    },
+    {
+      "date": "2026-08-19",
+      "close": 71.0
+    },
+    {
+      "date": "2026-08-20",
+      "close": 71.0
+    },
+    {
+      "date": "2026-08-21",
+      "close": 70.3
+    },
+    {
+      "date": "2026-08-24",
+      "close": 70.0
+    },
+    {
+      "date": "2026-08-25",
+      "close": 70.1
+    },
+    {
+      "date": "2026-08-26",
+      "close": 70.1
+    },
+    {
+      "date": "2026-08-27",
+      "close": 70.3
+    },
+    {
+      "date": "2026-08-28",
+      "close": 69.8
+    },
+    {
+      "date": "2026-08-31",
+      "close": 70.3
+    },
+    {
+      "date": "2026-09-01",
+      "close": 70.1
+    },
+    {
+      "date": "2026-09-02",
+      "close": 69.4
+    },
+    {
+      "date": "2026-09-03",
+      "close": 68.4
+    },
+    {
+      "date": "2026-09-04",
+      "close": 69.8
+    },
+    {
+      "date": "2026-09-07",
+      "close": 69.3
+    },
+    {
+      "date": "2026-09-08",
+      "close": 68.7
+    },
+    {
+      "date": "2026-09-09",
+      "close": 70.0
+    },
+    {
+      "date": "2026-09-10",
+      "close": 69.9
+    },
+    {
+      "date": "2026-09-11",
+      "close": 68.6
+    },
+    {
+      "date": "2026-09-14",
+      "close": 67.7
+    },
+    {
+      "date": "2026-09-15",
+      "close": 66.6
+    },
+    {
+      "date": "2026-09-16",
+      "close": 66.7
+    },
+    {
+      "date": "2026-09-17",
+      "close": 67.1
+    },
+    {
+      "date": "2026-09-18",
+      "close": 67.7
+    },
+    {
+      "date": "2026-09-21",
+      "close": 67.9
+    },
+    {
+      "date": "2026-09-22",
+      "close": 68.5
+    },
+    {
+      "date": "2026-09-23",
+      "close": 67.5
+    },
+    {
+      "date": "2026-09-24",
+      "close": 67.2
+    },
+    {
+      "date": "2026-09-29",
+      "close": 67.2
+    },
+    {
+      "date": "2026-09-30",
+      "close": 68.4
+    },
+    {
+      "date": "2026-10-01",
+      "close": 68.5
+    },
+    {
+      "date": "2026-10-02",
+      "close": 68.3
+    },
+    {
+      "date": "2026-10-05",
+      "close": 68.7
+    },
+    {
+      "date": "2026-10-06",
+      "close": 68.8
+    },
+    {
+      "date": "2026-10-07",
+      "close": 68.1
+    },
+    {
+      "date": "2026-10-08",
+      "close": 68.0
+    },
+    {
+      "date": "2026-10-12",
+      "close": 68.8
+    },
+    {
+      "date": "2026-10-13",
+      "close": 68.4
+    },
+    {
+      "date": "2026-10-14",
+      "close": 68.4
+    },
+    {
+      "date": "2026-10-15",
+      "close": 66.8
+    },
+    {
+      "date": "2026-10-16",
+      "close": 66.8
+    },
+    {
+      "date": "2026-10-19",
+      "close": 66.8
+    },
+    {
       "date": "2026-10-20",
-      "close": 66.0,
-      "volume_shares": 112484.0,
-      "turnover_twd": 7445846.0
+      "close": 66.0
     },
     {
       "date": "2026-10-21",
-      "close": 66.8,
-      "volume_shares": 197095.0,
-      "turnover_twd": 13207327.0
+      "close": 66.8
     },
     {
       "date": "2026-10-22",
-      "close": 66.8,
-      "volume_shares": 119804.0,
-      "turnover_twd": 8014312.0
+      "close": 66.8
     },
     {
       "date": "2026-10-27",
-      "close": 66.8,
-      "volume_shares": 194402.0,
-      "turnover_twd": 13030320.0
+      "close": 66.8
     },
     {
       "date": "2026-10-28",
-      "close": 66.7,
-      "volume_shares": 140870.0,
-      "turnover_twd": 9396136.0
+      "close": 66.7
     },
     {
       "date": "2026-10-29",
-      "close": 66.7,
-      "volume_shares": 520781.0,
-      "turnover_twd": 34549457.0
+      "close": 66.7
     },
     {
       "date": "2026-10-30",
-      "close": 63.5,
-      "volume_shares": 248392.0,
-      "turnover_twd": 15838309.0
+      "close": 63.5
     },
     {
       "date": "2026-11-02",
-      "close": 62.1,
-      "volume_shares": 88517.0,
-      "turnover_twd": 5519727.0
+      "close": 62.1
     },
     {
       "date": "2026-11-03",
-      "close": 60.0,
-      "volume_shares": 130540.0,
-      "turnover_twd": 7871093.0
+      "close": 60.0
     },
     {
       "date": "2026-11-04",
-      "close": 59.3,
-      "volume_shares": 145706.0,
-      "turnover_twd": 8622005.0
+      "close": 59.3
     },
     {
       "date": "2026-11-05",
-      "close": 56.6,
-      "volume_shares": 213071.0,
-      "turnover_twd": 12314834.0
+      "close": 56.6
     },
     {
       "date": "2026-11-06",
-      "close": 62.1,
-      "volume_shares": 665317.0,
-      "turnover_twd": 37761438.0
+      "close": 62.1
     },
     {
       "date": "2026-11-09",
-      "close": 64.7,
-      "volume_shares": 299263.0,
-      "turnover_twd": 18929283.0
+      "close": 64.7
     },
     {
       "date": "2026-11-10",
-      "close": 63.4,
-      "volume_shares": 171920.0,
-      "turnover_twd": 11059542.0
+      "close": 63.4
     },
     {
       "date": "2026-11-11",
-      "close": 62.8,
-      "volume_shares": 131151.0,
-      "turnover_twd": 8000484.0
+      "close": 62.8
     },
     {
       "date": "2026-11-12",
-      "close": 60.7,
-      "volume_shares": 96621.0,
-      "turnover_twd": 5851365.0
+      "close": 60.7
     },
     {
       "date": "2026-11-13",
-      "close": 61.2,
-      "volume_shares": 61569.0,
-      "turnover_twd": 3733948.0
+      "close": 61.2
     },
     {
       "date": "2026-11-16",
-      "close": 58.1,
-      "volume_shares": 82934.0,
-      "turnover_twd": 4853996.0
+      "close": 58.1
     },
     {
       "date": "2026-11-17",
-      "close": 57.1,
-      "volume_shares": 95922.0,
-      "turnover_twd": 5507727.0
+      "close": 57.1
     },
     {
       "date": "2026-11-18",
-      "close": 57.9,
-      "volume_shares": 221557.0,
-      "turnover_twd": 12634913.0
+      "close": 57.9
     },
     {
       "date": "2026-11-19",
-      "close": 56.7,
-      "volume_shares": 355830.0,
-      "turnover_twd": 20170704.0
+      "close": 56.7
     },
     {
       "date": "2026-11-20",
-      "close": 53.8,
-      "volume_shares": 399425.0,
-      "turnover_twd": 21377478.0
+      "close": 53.8
     },
     {
       "date": "2026-11-23",
-      "close": 54.2,
-      "volume_shares": 215161.0,
-      "turnover_twd": 11574697.0
+      "close": 54.2
     },
     {
       "date": "2026-11-24",
-      "close": 59.6,
-      "volume_shares": 255868.0,
-      "turnover_twd": 14804299.0
+      "close": 59.6
     },
     {
       "date": "2026-11-25",
-      "close": 55.3,
-      "volume_shares": 216154.0,
-      "turnover_twd": 12102451.0
+      "close": 55.3
     },
     {
       "date": "2026-11-26",
-      "close": 56.3,
-      "volume_shares": 249769.0,
-      "turnover_twd": 14098056.0
+      "close": 56.3
     },
     {
       "date": "2026-11-27",
-      "close": 55.8,
-      "volume_shares": 58266.0,
-      "turnover_twd": 3224439.0
+      "close": 55.8
+    },
+    {
+      "date": "2026-11-30",
+      "close": 55.6
     },
     {
       "date": "2026-12-01",
-      "close": 55.5,
-      "volume_shares": 244363.0,
-      "turnover_twd": 13658687.0
+      "close": 55.5
     },
     {
       "date": "2026-12-02",
-      "close": 54.7,
-      "volume_shares": 205367.0,
-      "turnover_twd": 11374394.0
+      "close": 54.7
     },
     {
       "date": "2026-12-03",
-      "close": 54.9,
-      "volume_shares": 172251.0,
-      "turnover_twd": 9404969.0
+      "close": 54.9
     },
     {
       "date": "2026-12-04",
-      "close": 53.6,
-      "volume_shares": 39024.0,
-      "turnover_twd": 2102436.0
+      "close": 53.6
     },
     {
       "date": "2026-12-07",
-      "close": 52.1,
-      "volume_shares": 143848.0,
-      "turnover_twd": 7437886.0
+      "close": 52.1
+    },
+    {
+      "date": "2026-12-08",
+      "close": 51.9
     },
     {
       "date": "2026-12-09",
-      "close": 50.8,
-      "volume_shares": 779689.0,
-      "turnover_twd": 39293915.0
+      "close": 50.8
     },
     {
       "date": "2026-12-10",
-      "close": 50.4,
-      "volume_shares": 710325.0,
-      "turnover_twd": 35683159.0
+      "close": 50.4
     },
     {
       "date": "2026-12-11",
-      "close": 50.9,
-      "volume_shares": 661292.0,
-      "turnover_twd": 33028325.0
+      "close": 50.9
     },
     {
       "date": "2026-12-14",
-      "close": 50.5,
-      "volume_shares": 126483.0,
-      "turnover_twd": 6349278.0
+      "close": 50.5
     },
     {
       "date": "2026-12-15",
-      "close": 50.5,
-      "volume_shares": 80464.0,
-      "turnover_twd": 4040891.0
+      "close": 50.5
+    },
+    {
+      "date": "2026-12-16",
+      "close": 50.5
     }
   ]
 }
