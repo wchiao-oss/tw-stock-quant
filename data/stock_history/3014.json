@@ -1078,6 +1078,12 @@
       "close": 123.0,
       "volume_shares": 443744.0,
       "turnover_twd": 54264700.0
+    },
+    {
+      "date": "2026-12-24",
+      "close": 123.5,
+      "volume_shares": 421923.0,
+      "turnover_twd": 52232578.0
     }
   ]
 }
